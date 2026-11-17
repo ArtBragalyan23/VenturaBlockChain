@@ -1,3 +1,5 @@
+package chain;
+import crypto.Hashing;
 public final class Block {
     private final int index;
     private final long createdAt;
@@ -12,7 +14,7 @@ public final class Block {
         this.data = data;
         this.previousHash = previousHash;
         this.nonce = nonce;
-        hash = calculateHash();
+        this.hash = calculateHash();
     }
 
     public String calculateHash() {
