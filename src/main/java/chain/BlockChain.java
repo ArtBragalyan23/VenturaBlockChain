@@ -6,15 +6,13 @@ import java.util.List;
 
 public class BlockChain {
     private final List<Block> chain = new ArrayList<>();
-    private final int difficulty;
 
-    public BlockChain(int difficulty) {
-        this.difficulty = difficulty;
+    public BlockChain() {
         chain.add(createGenesisBlock());
     }
 
     private Block createGenesisBlock() {
-        Block genesisBlock = new Block(0, 22, "VenturaBlock", "0", 0);
+        Block genesisBlock = new Block(0, 23, "VenturaBlock", "0", 0);
         return genesisBlock;
     }
 
